@@ -1,0 +1,4 @@
+- Git init: Khởi tạo thư mục được quản lý bởi git
+- Git add <tên file>: thêm file vào vùng staging
+- Git add .: đưa toàn bộ file từ vùng working vào vùng staging
+- Git commit -m<message>: tạo một commit với nội dung <message>
